@@ -42,7 +42,7 @@ El sistema más simple: **un solo proceso en memoria a la vez**.
 
 Ventaja: Muy simple de implementar.
 Desventaja: CPU ociosa mientras el proceso espera E/S.
-Ejemplo: MS-DOS.
+Ejemplo historico: sistemas monotarea de primera generacion de PC.
 ```
 
 ---
@@ -194,5 +194,3 @@ El proceso continúa como si nada
 | Archivo | Descripción |
 |---------|-------------|
 | [`practica/01_simulador_memoria.py`](./practica/01_simulador_memoria.py) | Simulador de particiones fijas y variables |
-| [`practica/02_paginacion.py`](./practica/02_paginacion.py) | Simulador de paginación y reemplazo de páginas |
-| [`practica/enunciados.md`](./practica/enunciados.md) | Ejercicios de administración de memoria |

@@ -1,111 +1,108 @@
-# 💻 Sistemas Operativos
+# Sistemas Operativos
 
-> **Ing. Msc. Juan Carlos Peinado Pereira** · Universidad  
-> Teoría + Prácticas en Python y línea de comandos
+Guia de la materia orientada a fundamentos teoricos, ejercicios practicos, rubricas de evaluacion y proyectos integradores.
 
----
+## Objetivo General
 
-## 🎯 Objetivo General
+Desarrollar competencias para analizar, administrar y asegurar sistemas operativos actuales (Windows 11, Linux y macOS), aplicando conceptos de procesos, memoria, archivos, shell y seguridad.
 
-Desarrollar las habilidades analíticas y técnicas que permitan sacar las mejores ventajas del sistema operativo, brindando seguridad a la información administrada por el mismo.
+## Estructura Docente del Curso
 
----
+Cada unidad se organiza con el mismo enfoque pedagogico:
 
-## 📂 Contenido del Repositorio
+1. Fundamentos teoricos
+2. Ejercicios guiados y practica en laboratorio
+3. Rubrica de evaluacion por desempeno
+4. Integracion con un mini-proyecto o evidencia aplicable
 
-| Unidad | Tema |
-|--------|------|
-| [Unidad 1](./unidad1/) | Vista Previa del Sistema Operativo Windows XP |
-| [Unidad 2](./unidad2/) | Introducción a los Sistemas Operativos |
-| [Unidad 3](./unidad3/) | Procesos y Planificación |
-| [Unidad 4](./unidad4/) | Entrada / Salida |
-| [Unidad 5](./unidad5/) | Administración de Memoria |
-| [Unidad 6](./unidad6/) | Sistema de Archivos |
-| [Unidad 7](./unidad7/) | Sistema Operativo MS-DOS y Línea de Comandos |
-| [Unidad 8](./unidad8/) | Seguridad en Sistemas Operativos |
-| [Proyectos](./proyectos/) | Trabajos prácticos integradores |
+## Mapa de Unidades
 
----
+| Unidad | Tema central | Evidencia principal |
+|--------|--------------|---------------------|
+| [Unidad 1](./unidad1/) | Entorno de SO actuales y virtualizacion | Exploracion del sistema desde Python |
+| [Unidad 2](./unidad2/) | Introduccion e historia de los SO | Analisis comparativo de generaciones |
+| [Unidad 3](./unidad3/) | Procesos y planificacion | Simulador de algoritmos de CPU |
+| [Unidad 4](./unidad4/) | Entrada/Salida y deadlocks | Simulacion de interbloqueos |
+| [Unidad 5](./unidad5/) | Administracion de memoria | Simulador de asignacion de memoria |
+| [Unidad 6](./unidad6/) | Sistema de archivos | Gestion de archivos y estructuras |
+| [Unidad 7](./unidad7/) | Shell y automatizacion de comandos | Ejecucion y scripting basico |
+| [Unidad 8](./unidad8/) | Seguridad en SO | Controles basicos de seguridad |
+| [Proyectos](./proyectos/) | Integracion de unidades | Proyecto aplicado por equipos |
 
-## 🗂️ Estructura de cada Unidad
+## Guia de Trabajo por Unidad
 
-```
-unidadX/
-├── README.md        ← Teoría completa con diagramas
-├── teoria/          ← Apuntes y resúmenes adicionales
-└── practica/        ← Scripts Python y ejercicios prácticos
-    ├── XX_practica.py
-    └── enunciados.md
-```
+Use este esquema para planear clase, practica y evaluacion:
 
----
+```text
+1) Fundamentos teoricos
+     - Conceptos clave
+     - Modelos y diagramas
+     - Casos en SO actuales
 
-## ⚙️ Requisitos
+2) Ejercicios
+     - Ejercicios de comprension
+     - Practica con script Python
+     - Evidencia de ejecucion y analisis
 
-- Python 3.8 o superior (para las prácticas de simulación)
-- Sistema operativo: Windows / Linux / macOS
-- Sin librerías externas para la mayoría de prácticas
+3) Rubrica
+     - Comprension conceptual
+     - Correctitud tecnica
+     - Analisis y comunicacion
+     - Buenas practicas
 
-```bash
-python --version   # verificar versión
-```
-
----
-
-## 🗺️ Mapa del Curso
-
-```
-Unidad 1               Unidad 2
-Entorno Windows  ──▶  Fundamentos teóricos de SO
-     │                (historia, conceptos, tipos)
-     ▼
-Unidad 3               Unidad 4
-Procesos y      ──▶   Entrada / Salida
-Planificación         (hardware, software, bloqueo)
-     │
-     ▼
-Unidad 5               Unidad 6
-Administración  ──▶   Sistema de Archivos
-de Memoria            (FAT, NTFS, Linux)
-     │
-     ▼
-Unidad 7               Unidad 8
-MS-DOS y       ──▶   Seguridad en
-Comandos              Sistemas Operativos
-     │
-     ▼
-Proyectos Integradores
+4) Cierre con mini-proyecto
+     - Problema aplicado
+     - Entregable verificable
+     - Reflexion tecnica
 ```
 
----
+## Rubrica Base Recomendada
 
-## 📊 Sistema de Evaluación
+| Criterio | Excelente (5) | Bueno (4) | Basico (3) | Insuficiente (1-2) |
+|----------|----------------|-----------|------------|--------------------|
+| Fundamento teorico | Explica con precision y relaciona conceptos | Explica conceptos principales | Define parcialmente | Definiciones incorrectas o incompletas |
+| Implementacion | Solucion correcta y robusta | Solucion correcta con detalles menores | Solucion parcial | No resuelve el problema |
+| Analisis de resultados | Interpreta, compara y justifica | Interpreta resultados | Describe sin analizar | Sin evidencia de analisis |
+| Calidad tecnica | Codigo claro, probado y ordenado | Codigo funcional y legible | Codigo con problemas de estructura | Codigo poco funcional o no ejecutable |
 
-| Componente | Porcentaje |
-|------------|-----------|
-| Trabajos Prácticos | 15% |
-| Exámenes Parciales | 50% |
-| Examen Final | 30% |
-| Trabajo de Investigación | 5% |
+## Proyectos del Curso
 
----
+Los proyectos consolidan conocimientos entre unidades y deben incluir:
 
-## 📚 Bibliografía
+1. Contexto y problema
+2. Diseno tecnico
+3. Implementacion
+4. Pruebas y resultados
+5. Conclusiones y mejoras
 
-- Andrew S. Tanenbaum — *Sistemas Operativos*, 1980
-- James L. Peterson — *Sistemas Operativos*, 1984
-- Microsoft — *Manual del MS-DOS*
-- Microsoft — *Manual del Usuario Windows XP*
-- [GNU/Linux](http://www.gnu.org/home.es.html)
-- [Linux-ES Manuales](http://www.linux-es.org/manuales)
+Consulte [proyectos/README.md](./proyectos/README.md) para los proyectos integradores disponibles.
 
----
+## Requisitos Tecnicos
 
-## 👨‍🏫 Docente
+- Python 3.10 o superior
+- Sistema operativo actual: Windows 11, distribuciones Linux actuales o macOS
+- Terminal del sistema (PowerShell, CMD, Bash o Zsh)
 
-**Ing. Msc. Juan Carlos Peinado Pereira**  
-🔗 [github.com/profjcp](https://github.com/profjcp)
+## Evaluacion Sugerida
 
----
+| Componente | Peso |
+|------------|------|
+| Ejercicios y practicas | 30% |
+| Quices y parciales | 40% |
+| Proyecto integrador | 25% |
+| Participacion e informe corto | 5% |
 
-> 💡 ¿Encontraste un error? Abre un **Issue** o envía un **Pull Request**.
+## Bibliografia Actualizada
+
+- Andrew S. Tanenbaum, Herbert Bos - Modern Operating Systems
+- Abraham Silberschatz, Peter B. Galvin, Greg Gagne - Operating System Concepts
+- Documentacion oficial de Microsoft para Windows 11
+- Documentacion oficial de Linux (kernel y user space)
+- Documentacion oficial de Apple para macOS
+
+## Docente
+
+Ing. Msc. Juan Carlos Peinado Pereira
+GitHub: https://github.com/profjcp
+
+Si encuentra un error o desea proponer mejoras, abra un issue o envie un pull request.

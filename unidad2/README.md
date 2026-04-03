@@ -46,7 +46,7 @@ Un **Sistema Operativo (SO)** es el software fundamental que actúa como interme
 1965-1980    → 2ª/3ª generación: circuitos integrados, multiprogramación
 1980-1990    → 4ª generación: PCs, MS-DOS, primeras GUI
 1990-2000    → Windows 3.1, 95, 98 / Linux / MacOS
-2000-hoy     → Windows XP/7/10/11, Linux moderno, Android, iOS
+2000-hoy     → Windows 7/10/11, Linux moderno, Android, iOS
 ```
 
 ---
@@ -119,13 +119,13 @@ Evolución de la multiprogramación: cada usuario recibe "un turno" de CPU peri�
 1985 → Windows 1.0 (GUI sobre MS-DOS)
 1991 → Linux (kernel de código abierto por Linus Torvalds)
 1995 → Windows 95 (SO autónomo con GUI)
-2001 → Windows XP (unificación NT + 9x)
+2021 → Windows 11 (seguridad reforzada, TPM y virtualización integrada)
 ```
 
 ### Comparativa de interfaces
 
 ```
-MS-DOS (CLI):                    Windows XP (GUI):
+MS-DOS (CLI):                    Windows 11 (GUI):
 C:\> dir                         ┌────────────────────┐
 C:\> cd documentos               │  🖥️  📁  🌐  📧    │
 C:\DOCUMENTOS> copy a.txt b.txt  │                    │
@@ -199,6 +199,4 @@ Usuario ──→  bash / cmd.exe / PowerShell  ──→  Kernel del SO
 
 | Archivo | Descripción |
 |---------|-------------|
-| [`practica/01_historia_so.py`](./practica/01_historia_so.py) | Línea de tiempo interactiva de los SO |
-| [`practica/02_tipos_so.py`](./practica/02_tipos_so.py) | Comparativa de tipos de SO |
-| [`practica/enunciados.md`](./practica/enunciados.md) | Ejercicios teórico-prácticos |
+| [`README.md`](./README.md) | Fundamentos teoricos, evolucion y clasificacion de sistemas operativos |

@@ -158,7 +158,7 @@ Solución: Desfragmentación (compactar los datos)
 | Sistema | SO | Características |
 |---------|-----|----------------|
 | **FAT32** | Windows 9x | Simple, compatible, límite 4 GB por archivo |
-| **NTFS** | Windows NT/XP/10 | Permisos, cifrado, journaling, sin límite práctico |
+| **NTFS** | Windows 10/11 | Permisos, cifrado, journaling, sin limite practico |
 | **ext4** | Linux | Journaling, gran rendimiento, límite 16 TB |
 | **HFS+** | macOS | Optimizado para Mac, case-insensitive |
 | **exFAT** | Universal | Para USB/SD, sin límite de tamaño de archivo |
@@ -190,5 +190,3 @@ Ejemplos reales:
 | Archivo | Descripción |
 |---------|-------------|
 | [`practica/01_gestion_archivos.py`](./practica/01_gestion_archivos.py) | Gestión de archivos y directorios con Python |
-| [`practica/02_fat_simulador.py`](./practica/02_fat_simulador.py) | Simulador de FAT y fragmentación |
-| [`practica/enunciados.md`](./practica/enunciados.md) | Ejercicios de sistema de archivos |

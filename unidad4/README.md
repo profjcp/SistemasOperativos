@@ -189,6 +189,4 @@ Estado: DEADLOCK — nadie puede continuar
 
 | Archivo | Descripción |
 |---------|-------------|
-| [`practica/01_simulador_io.py`](./practica/01_simulador_io.py) | Simular operaciones de E/S con polling vs interrupciones |
 | [`practica/02_deadlock.py`](./practica/02_deadlock.py) | Detectar y visualizar deadlocks |
-| [`practica/enunciados.md`](./practica/enunciados.md) | Ejercicios de E/S y deadlock |

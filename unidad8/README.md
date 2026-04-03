@@ -190,5 +190,3 @@ Ejemplo de contraseña fuerte: "J!u4n_S@linas#2024"
 | Archivo | Descripción |
 |---------|-------------|
 | [`practica/01_seguridad_basica.py`](./practica/01_seguridad_basica.py) | Hashing, cifrado y evaluación de contraseñas |
-| [`practica/02_auditoria_sistema.py`](./practica/02_auditoria_sistema.py) | Auditoría y logs del sistema |
-| [`practica/enunciados.md`](./practica/enunciados.md) | Ejercicios de seguridad |

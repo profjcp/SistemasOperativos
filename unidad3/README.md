@@ -184,5 +184,3 @@ Desventaja: mucho cambio de contexto si quantum es muy pequeño
 | Archivo | Descripción |
 |---------|-------------|
 | [`practica/01_simulador_planificacion.py`](./practica/01_simulador_planificacion.py) | Simulador FCFS, SJF y Round Robin |
-| [`practica/02_estados_proceso.py`](./practica/02_estados_proceso.py) | Simulación de estados de proceso |
-| [`practica/enunciados.md`](./practica/enunciados.md) | Ejercicios de planificación |

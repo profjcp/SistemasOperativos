@@ -1,232 +1,144 @@
-# Unidad 1 · Vista Previa de un Sistema Operativo
+# Unidad 1 - Vista previa de un sistema operativo actual
 
-## 🎯 Objetivo
+## Objetivo
 
-Conocer el entorno de trabajo de un sistema operativo moderno, instalarlo y configurarlo en un ambiente de máquina virtual, y explorar sus componentes fundamentales.
+Reconocer el entorno de trabajo de sistemas operativos actuales, preparar un laboratorio virtual y explorar componentes basicos de administracion del sistema.
 
----
+## 1.1 Ambiente del sistema operativo actual
 
-## 1.1 Ambiente del Sistema Operativo: Windows XP
+Esta unidad se enfoca en plataformas vigentes: Windows 11, Linux de escritorio y macOS.
 
-Windows XP fue uno de los sistemas operativos más exitosos de Microsoft. Aunque ya no recibe soporte oficial, su arquitectura sirve como modelo de referencia para entender los SO modernos.
+### Componentes comunes del entorno grafico
 
-### Componentes visuales del entorno
-
-```
-┌─────────────────────────────────────────────────────────────────┐
-│  Barra de título                          [_][□][X]             │
-├─────────────────────────────────────────────────────────────────┤
-│  Menú: Archivo  Edición  Ver  Herramientas  Ayuda               │
-├─────────────────────────────────────────────────────────────────┤
-│                                                                  │
-│              ÁREA DE TRABAJO (ESCRITORIO)                        │
-│                                                                  │
-│   🖥️ Mi PC        🌐 Internet       📁 Mis Documentos           │
-│                                                                  │
-│   📂 Papelera                                                    │
-│                                                                  │
-├─────────────────────────────────────────────────────────────────┤
-│ [Inicio] [🖥️ Mi PC] [📁 Docs]          🔊 📶 12:30 PM          │
-│  Barra de tareas                              Bandeja del sistema│
-└─────────────────────────────────────────────────────────────────┘
-```
-
-### Elementos clave del entorno
-
-| Elemento | Función |
+| Elemento | Funcion |
 |----------|---------|
-| **Escritorio** | Espacio de trabajo principal |
-| **Barra de tareas** | Lista de programas abiertos |
-| **Botón Inicio** | Acceso a programas, configuración, apagado |
-| **Panel de Control** | Configuración del sistema |
-| **Explorador de Windows** | Gestión de archivos y carpetas |
-| **Bandeja del sistema** | Programas en segundo plano, hora, volumen |
+| Escritorio | Espacio principal de trabajo |
+| Barra/Dock | Acceso a aplicaciones activas y fijadas |
+| Menu del sistema | Configuracion, energia, red y usuarios |
+| Explorador/Finder | Gestion de archivos y carpetas |
+| Centro de notificaciones | Alertas del sistema y aplicaciones |
 
----
+## 1.2 Laboratorio con maquina virtual
 
-## 1.2 Instalación de la Máquina Virtual
+Una maquina virtual permite practicar configuracion, red y comandos sin comprometer el sistema anfitrion.
 
-Una **máquina virtual (VM)** permite ejecutar un sistema operativo dentro de otro. Es como tener una computadora simulada dentro de tu computadora real.
+### Herramientas recomendadas
 
-### ¿Por qué usar máquinas virtuales?
+- VirtualBox
+- VMware Workstation Player o VMware Fusion
+- UTM (alternativa ligera en macOS)
 
-```
-Tu computadora (Host)
-┌─────────────────────────────────────────┐
-│  Sistema Operativo Host (Windows 11)    │
-│  ┌────────────────────────────────┐     │
-│  │  VirtualBox / VMware           │     │
-│  │  ┌──────────────────────────┐  │     │
-│  │  │  SO Invitado (Windows XP)│  │     │
-│  │  │  (máquina virtual)       │  │     │
-│  │  └──────────────────────────┘  │     │
-│  └────────────────────────────────┘     │
-└─────────────────────────────────────────┘
-```
+### Guia rapida de creacion
 
-### Software recomendado
-
-- **VirtualBox** (gratuito): https://www.virtualbox.org
-- **VMware Workstation Player** (gratuito para uso personal)
-
-### Pasos generales para crear una VM
-
-```
-1. Descargar e instalar VirtualBox
-2. Hacer clic en "Nueva"
-3. Configurar:
-   - Nombre: "Windows-XP-Lab"
-   - Tipo: Microsoft Windows
-   - Versión: Windows XP (32-bit)
-   - RAM: 512 MB mínimo
-   - Disco duro: 10 GB (dinámico)
-4. Iniciar la VM e insertar la ISO del SO
-5. Seguir el asistente de instalación
+```text
+1. Crear una nueva VM
+2. Seleccionar una ISO actual (Windows 11 o Linux)
+3. Asignar recursos sugeridos:
+   - RAM: 4 GB o mas
+   - CPU: 2 nucleos o mas
+   - Disco: 40 GB dinamico
+4. Configurar red en NAT o puente
+5. Instalar el SO y crear usuario de laboratorio
 ```
 
----
+## 1.3 Instalacion y configuracion inicial
 
-## 1.3 Instalación de Windows XP
+### Fases de instalacion
 
-### Fases del proceso de instalación
-
-```
-Fase 1: Pre-instalación
-   → BIOS/UEFI detecta el medio de instalación
-   → Se carga el gestor de arranque
-   → Se inicia el asistente de instalación
-
-Fase 2: Particionado y formato
-   → Se elige la partición de destino
-   → Se formatea (FAT32 o NTFS)
-   → Se copian archivos del sistema
-
-Fase 3: Configuración inicial
-   → Nombre del equipo
-   → Clave de producto
-   → Zona horaria, idioma
-   → Configuración de red
-   → Creación de usuarios
-
-Fase 4: Primer inicio
-   → Detección de hardware
-   → Activación de Windows
-   → Listo para usar
+```text
+Fase 1: Arranque desde medio de instalacion
+Fase 2: Seleccion de disco y sistema de archivos
+Fase 3: Configuracion regional y cuentas
+Fase 4: Actualizaciones y controladores
+Fase 5: Validacion de red y herramientas basicas
 ```
 
----
+### Configuraciones base recomendadas
 
-## 1.4 Configuración del Sistema Operativo Windows XP
+1. Nombre del equipo y usuario administrador local
+2. Red y DNS
+3. Politicas de actualizacion automatica
+4. Configuracion de firewall y privacidad
+5. Carpeta de trabajo del curso
 
-### Configuraciones esenciales
+## 1.4 Secuencia de arranque
 
-```
-Panel de Control
-├── Sistema            → Nombre del equipo, rendimiento
-├── Red                → Configuración TCP/IP
-├── Usuarios           → Crear/eliminar cuentas
-├── Pantalla           → Resolución, fondo de escritorio
-├── Agregar Hardware   → Drivers de dispositivos
-└── Opciones de carpeta→ Mostrar archivos ocultos
-```
-
-### Configurar red TCP/IP manualmente
-
-```
-Panel de Control → Conexiones de Red → Área Local
-→ Propiedades → TCP/IP → Propiedades
-  ┌─────────────────────────────────┐
-  │ Dirección IP:    192.168.1.10   │
-  │ Máscara:         255.255.255.0  │
-  │ Puerta de enlace: 192.168.1.1   │
-  │ DNS primario:    8.8.8.8        │
-  └─────────────────────────────────┘
+```text
+1. Encendido
+2. POST/firmware (UEFI)
+3. Gestor de arranque
+4. Carga del kernel
+5. Inicializacion de servicios
+6. Inicio de sesion
+7. Entorno de usuario listo
 ```
 
----
+## 1.5 Usuarios, permisos, archivos y shell
 
-## 1.5 Puesta en Marcha del Sistema Operativo
+### Sistemas de archivos de referencia
 
-### Secuencia de arranque (Boot)
+| Plataforma | Sistema principal | Nota |
+|------------|-------------------|------|
+| Windows 11 | NTFS/ReFS | Permisos ACL y journaling |
+| Linux | ext4/xfs/btrfs | Permisos POSIX y enlaces |
+| macOS | APFS | Snapshots y cifrado integrado |
 
-```
-1. ENCENDER el equipo
-        ↓
-2. POST (Power-On Self Test)
-   → La BIOS verifica hardware
-        ↓
-3. BIOS busca dispositivo de arranque
-   (disco duro, USB, CD)
-        ↓
-4. MBR (Master Boot Record)
-   → Carga el gestor de arranque
-        ↓
-5. Carga del Kernel del SO
-   → Se inicializa el núcleo
-        ↓
-6. Inicio de servicios y controladores
-        ↓
-7. Pantalla de inicio de sesión (Login)
-        ↓
-8. Escritorio listo para el usuario
-```
+### Tipos de cuenta
 
----
+- Administrador
+- Usuario estandar
+- Invitado o cuenta restringida
 
-## 1.6 Sistemas de Archivos, Usuarios, Permisos, Grupos, Shell y Comandos
+### Shells actuales
 
-### Sistemas de archivos en Windows XP
+| Plataforma | Shell frecuente |
+|------------|------------------|
+| Windows | PowerShell, CMD |
+| Linux | Bash, Zsh |
+| macOS | Zsh |
 
-| Sistema | Descripción | Tamaño máx. archivo |
-|---------|-------------|---------------------|
-| **FAT32** | Compatible, sin seguridad | 4 GB |
-| **NTFS** | Seguridad, permisos, cifrado | 16 TB |
+### Comandos base equivalentes
 
-### Tipos de usuarios
+| Tarea | Windows | Linux/macOS |
+|------|---------|-------------|
+| Listar archivos | `dir` | `ls -la` |
+| Cambiar directorio | `cd` | `cd` |
+| Crear carpeta | `mkdir nombre` | `mkdir nombre` |
+| Copiar archivo | `copy a b` | `cp a b` |
+| Eliminar archivo | `del a.txt` | `rm a.txt` |
+| Mostrar red | `ipconfig` | `ip a` o `ifconfig` |
 
-```
-Administrador (Administrator)
-    ↓ máximos permisos
-Usuario estándar (Power User)
-    ↓ permisos limitados
-Usuario invitado (Guest)
-    ↓ mínimos permisos
-```
+## Fundamentos teoricos
 
-### Permisos NTFS básicos
+1. Arquitectura basica de un SO (kernel, servicios, interfaz)
+2. Diferencia entre sistema anfitrion e invitado
+3. Relacion entre usuarios, permisos y seguridad
 
-| Permiso | Descripción |
+## Ejercicios sugeridos
+
+1. Identificar componentes del entorno en el SO del estudiante
+2. Crear y configurar una VM funcional
+3. Comparar 10 comandos entre Windows y Linux/macOS
+
+## Rubrica de la unidad
+
+| Criterio | 5 | 3 | 1 |
+|----------|---|---|---|
+| Comprension conceptual | Explica con precision y ejemplos | Explica parcialmente | Muestra confusiones fuertes |
+| Practica en laboratorio | VM operativa y bien configurada | VM con configuracion minima | VM no funcional |
+| Evidencia tecnica | Capturas, comandos y analisis completo | Evidencia parcial | Sin evidencia verificable |
+
+## Evidencia de mini-proyecto
+
+Entregar una ficha tecnica del entorno de laboratorio (host + VM) con:
+
+1. Recursos asignados
+2. Configuracion de red
+3. Usuario y permisos iniciales
+4. Lista corta de comandos probados
+
+## Archivos de esta unidad
+
+| Archivo | Descripcion |
 |---------|-------------|
-| **Lectura** | Ver contenido del archivo/carpeta |
-| **Escritura** | Modificar o crear archivos |
-| **Ejecución** | Ejecutar programas |
-| **Control total** | Todos los permisos anteriores |
-
-### Shell y comandos básicos
-
-La **Shell** (o intérprete de comandos) permite interactuar con el SO mediante texto.
-
-En Windows XP: `cmd.exe`
-
-```batch
-:: Comandos básicos CMD de Windows XP
-dir              :: listar archivos (= ls en Linux)
-cd carpeta       :: cambiar directorio
-md nueva         :: crear directorio (= mkdir)
-copy a.txt b.txt :: copiar archivo
-del archivo.txt  :: eliminar archivo
-type archivo.txt :: mostrar contenido
-ipconfig         :: mostrar configuración de red
-ping 8.8.8.8     :: verificar conectividad
-tasklist         :: listar procesos activos
-```
-
----
-
-## 📁 Archivos de esta unidad
-
-| Archivo | Descripción |
-|---------|-------------|
-| [`practica/01_explorar_sistema.py`](./practica/01_explorar_sistema.py) | Explorar el SO con Python |
-| [`practica/02_gestion_usuarios.py`](./practica/02_gestion_usuarios.py) | Simular gestión de usuarios y permisos |
-| [`practica/enunciados.md`](./practica/enunciados.md) | Ejercicios prácticos |
+| [practica/01_explorar_sistema.py](./practica/01_explorar_sistema.py) | Exploracion del sistema operativo desde Python |
