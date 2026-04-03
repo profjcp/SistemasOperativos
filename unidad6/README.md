@@ -185,8 +185,34 @@ Ejemplos reales:
 
 ---
 
-## 📁 Archivos de esta unidad
+## Ejercicios sugeridos
 
-| Archivo | Descripción |
+1. Crear un arbol de directorios con Python y verificar la estructura resultante.
+2. Comparar las caracteristicas de NTFS, ext4 y APFS en una tabla.
+3. Calcular el desperdicio de espacio en disco con un tamano de cluster dado para 5 archivos de distinto tamano.
+
+## Rubrica de la unidad
+
+| Criterio | 5 | 3 | 1 |
+|----------|---|---|---|
+| Comprension conceptual | Explica organizacion de archivos, metodos de acceso y sistemas de archivos con precision | Explica parcialmente | Confusiones importantes |
+| Implementacion / evidencia | Script funcional que gestiona archivos y directorios correctamente | Implementacion parcial | No ejecuta correctamente |
+| Analisis de resultados | Compara sistemas de archivos y evalua fragmentacion con datos | Describe sin profundizar | Sin analisis |
+| Calidad tecnica | Codigo claro, manejo de errores y salida documentada | Codigo funcional | Codigo desordenado o sin manejo de errores |
+
+## Mini-proyecto
+
+Construir un script que:
+
+1. Cree una estructura de directorios de ejemplo
+2. Genere archivos de distintos tamanos
+3. Calcule y reporte el espacio total, utilizado y desperdiciado
+4. Compare el resultado entre dos tamanos de cluster diferentes
+
+---
+
+## Archivos de esta unidad
+
+| Archivo | Descripcion |
 |---------|-------------|
-| [`practica/01_gestion_archivos.py`](./practica/01_gestion_archivos.py) | Gestión de archivos y directorios con Python |
+| [`practica/01_gestion_archivos.py`](./practica/01_gestion_archivos.py) | Gestion de archivos y directorios con Python |

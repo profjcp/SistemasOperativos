@@ -179,8 +179,33 @@ Desventaja: mucho cambio de contexto si quantum es muy pequeño
 
 ---
 
-## 📁 Archivos de esta unidad
+## Ejercicios sugeridos
 
-| Archivo | Descripción |
+1. Calcular a mano los tiempos de espera y retorno para un lote de 5 procesos con FCFS, SJF y Round Robin.
+2. Ejecutar el simulador de planificacion y comparar graficamente los resultados de los tres algoritmos.
+3. Proponer un escenario donde Round Robin sea claramente mejor que SJF y justificar.
+
+## Rubrica de la unidad
+
+| Criterio | 5 | 3 | 1 |
+|----------|---|---|---|
+| Comprension conceptual | Explica estados, transiciones y algoritmos con precision | Explica parcialmente | Confusiones importantes |
+| Implementacion / evidencia | Simulacion correcta con resultados verificables | Simulacion parcial | No ejecuta o resultados incorrectos |
+| Analisis de resultados | Compara algoritmos, identifica ventajas y limitaciones | Describe sin profundizar | Sin analisis |
+| Calidad tecnica | Codigo claro, salida legible y bien documentada | Codigo funcional | Codigo poco funcional o desordenado |
+
+## Mini-proyecto
+
+Disenar un experimento donde se comparen al menos 3 algoritmos de planificacion con distintos conjuntos de procesos y se presente:
+
+1. Tabla de resultados (tiempo de espera, retorno, throughput)
+2. Grafico comparativo
+3. Conclusion sobre cual algoritmo conviene segun la carga
+
+---
+
+## Archivos de esta unidad
+
+| Archivo | Descripcion |
 |---------|-------------|
 | [`practica/01_simulador_planificacion.py`](./practica/01_simulador_planificacion.py) | Simulador FCFS, SJF y Round Robin |

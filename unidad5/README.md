@@ -189,8 +189,33 @@ El proceso continúa como si nada
 
 ---
 
-## 📁 Archivos de esta unidad
+## Ejercicios sugeridos
 
-| Archivo | Descripción |
+1. Calcular fragmentacion interna y externa para un conjunto de procesos con particiones fijas.
+2. Ejecutar el simulador de memoria y comparar First Fit, Best Fit y Worst Fit.
+3. Explicar como funciona la paginacion con un ejemplo de tabla de paginas de 4 entradas.
+
+## Rubrica de la unidad
+
+| Criterio | 5 | 3 | 1 |
+|----------|---|---|---|
+| Comprension conceptual | Explica esquemas de memoria, fragmentacion y paginacion con precision | Explica parcialmente | Confusiones importantes |
+| Implementacion / evidencia | Simulacion correcta con metricas de fragmentacion | Simulacion parcial | No ejecuta correctamente |
+| Analisis de resultados | Compara algoritmos de ajuste y justifica cual es mejor segun la carga | Describe sin profundizar | Sin analisis |
+| Calidad tecnica | Codigo claro, salida legible y resultados verificables | Codigo funcional | Codigo poco funcional o desordenado |
+
+## Mini-proyecto
+
+Disenar un experimento de asignacion de memoria con al menos 8 procesos de tamanos variados donde se compare:
+
+1. Fragmentacion interna vs externa
+2. Rendimiento de al menos 2 algoritmos de ajuste
+3. Conclusion con recomendacion justificada
+
+---
+
+## Archivos de esta unidad
+
+| Archivo | Descripcion |
 |---------|-------------|
 | [`practica/01_simulador_memoria.py`](./practica/01_simulador_memoria.py) | Simulador de particiones fijas y variables |

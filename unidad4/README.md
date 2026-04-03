@@ -185,8 +185,33 @@ Estado: DEADLOCK — nadie puede continuar
 
 ---
 
-## 📁 Archivos de esta unidad
+## Ejercicios sugeridos
 
-| Archivo | Descripción |
+1. Describir las cuatro condiciones necesarias para deadlock con un ejemplo propio.
+2. Ejecutar el simulador de deadlock y documentar un caso donde se detecte interbloqueo.
+3. Aplicar el algoritmo del banquero a un conjunto de procesos y determinar si el estado es seguro.
+
+## Rubrica de la unidad
+
+| Criterio | 5 | 3 | 1 |
+|----------|---|---|---|
+| Comprension conceptual | Explica E/S, polling, interrupciones y deadlock con precision | Explica parcialmente | Confusiones importantes |
+| Implementacion / evidencia | Simulacion funcional y casos documentados | Simulacion parcial | No ejecuta correctamente |
+| Analisis de resultados | Evalua estrategias de prevencion y justifica eleccion | Describe sin profundizar | Sin analisis |
+| Calidad tecnica | Codigo limpio, salida clara y pruebas completas | Codigo funcional | Codigo poco funcional o desordenado |
+
+## Mini-proyecto
+
+Simular un escenario de asignacion de recursos con al menos 4 procesos y 3 tipos de recurso donde:
+
+1. Se demuestre la existencia de un deadlock
+2. Se aplique una estrategia de prevencion o deteccion
+3. Se documente el antes y despues con evidencia de ejecucion
+
+---
+
+## Archivos de esta unidad
+
+| Archivo | Descripcion |
 |---------|-------------|
 | [`practica/02_deadlock.py`](./practica/02_deadlock.py) | Detectar y visualizar deadlocks |

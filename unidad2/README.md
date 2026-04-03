@@ -195,8 +195,34 @@ Usuario ──→  bash / cmd.exe / PowerShell  ──→  Kernel del SO
 
 ---
 
-## 📁 Archivos de esta unidad
+## Ejercicios sugeridos
 
-| Archivo | Descripción |
+1. Construir una linea de tiempo con los hitos mas importantes de cada generacion de SO.
+2. Comparar tres tipos de SO (monotarea, multitarea y distribuido) indicando ejemplos reales.
+3. Clasificar cinco SO actuales segun su tipo y justificar la clasificacion.
+
+## Rubrica de la unidad
+
+| Criterio | 5 | 3 | 1 |
+|----------|---|---|---|
+| Comprension conceptual | Explica generaciones y tipos con precision | Explica parcialmente | Confusiones importantes |
+| Implementacion / evidencia | Comparativa completa y bien fundamentada | Comparativa parcial | Sin evidencia verificable |
+| Analisis de resultados | Relaciona la evolucion con problemas que resolvio cada generacion | Describe sin profundizar | Sin analisis |
+| Calidad tecnica | Presentacion clara, ordenada y con fuentes | Presentacion aceptable | Desorganizada o sin fuentes |
+
+## Mini-proyecto
+
+Elaborar un informe comparativo de al menos 3 SO actuales (Windows 11, una distribucion Linux y macOS) indicando:
+
+1. Tipo de SO y arquitectura del kernel
+2. Modelo de procesos y planificacion
+3. Sistema de archivos principal
+4. Herramientas de seguridad integradas
+
+---
+
+## Archivos de esta unidad
+
+| Archivo | Descripcion |
 |---------|-------------|
 | [`README.md`](./README.md) | Fundamentos teoricos, evolucion y clasificacion de sistemas operativos |

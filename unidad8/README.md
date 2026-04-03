@@ -185,8 +185,34 @@ Ejemplo de contraseña fuerte: "J!u4n_S@linas#2024"
 
 ---
 
-## 📁 Archivos de esta unidad
+## Ejercicios sugeridos
 
-| Archivo | Descripción |
+1. Evaluar la fortaleza de 5 contrasenas diferentes con el script de la practica.
+2. Generar un hash SHA-256 de un archivo y verificar su integridad tras modificarlo.
+3. Investigar y documentar 3 herramientas de seguridad integradas en un SO actual.
+
+## Rubrica de la unidad
+
+| Criterio | 5 | 3 | 1 |
+|----------|---|---|---|
+| Comprension conceptual | Explica amenazas, mecanismos de defensa y buenas practicas con precision | Explica parcialmente | Confusiones importantes |
+| Implementacion / evidencia | Script funcional con hashing, cifrado y evaluacion de contrasenas | Implementacion parcial | No ejecuta correctamente |
+| Analisis de resultados | Evalua riesgos y propone mejoras fundamentadas | Describe sin profundizar | Sin analisis |
+| Calidad tecnica | Codigo seguro, claro y con manejo adecuado de datos sensibles | Codigo funcional | Codigo con malas practicas de seguridad |
+
+## Mini-proyecto
+
+Realizar una auditoria basica de seguridad del SO de laboratorio que incluya:
+
+1. Verificacion de politica de contrasenas
+2. Estado de firewall y puertos abiertos
+3. Revision de actualizaciones pendientes
+4. Informe con hallazgos y recomendaciones
+
+---
+
+## Archivos de esta unidad
+
+| Archivo | Descripcion |
 |---------|-------------|
-| [`practica/01_seguridad_basica.py`](./practica/01_seguridad_basica.py) | Hashing, cifrado y evaluación de contraseñas |
+| [`practica/01_seguridad_basica.py`](./practica/01_seguridad_basica.py) | Hashing, cifrado y evaluacion de contrasenas |
